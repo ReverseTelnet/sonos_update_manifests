@@ -221,6 +221,8 @@ from utilities.common_utilities import open_file_as_bytes
 
 
 def if_name_equals_main(manifest_files):
+    could_not_verify = set()
+    malformed_manifests = set()
     while manifest_files:
         file = manifest_files[0]
         contents = open_file_as_bytes(file)
@@ -238,9 +240,12 @@ def if_name_equals_main(manifest_files):
                     continue
             if not validated:
                 rich_print(f'[#C21858]Manifest Could Not Be Validated[/#C21858] --> {file}')
+                could_not_verify.add(file)
                 _ = manifest_files.pop(0)
         else:
+            malformed_manifests.add(file)
             _ = manifest_files.pop(0)
+    return could_not_verify, malformed_manifests
 
 
 
@@ -354,7 +359,7 @@ manifest_files = construct_manifest_file_list(input_object)
 
 
 
-if_name_equals_main(manifest_files)
+could_not_verify, malformed_manifests = if_name_equals_main(manifest_files)
 
 
 
