@@ -45,6 +45,8 @@ Script Usage:
 
 
 
+from natsort import ns
+from natsort import natsorted
 from utilities.common_utilities import PRINT_NEWLINES
 from utilities.common_utilities import get_clear_function_by_platform
 
@@ -154,7 +156,7 @@ def construct_manifest_file_list(input_object):
     if Path(input_object).is_file():
         manifest_files = [input_object]
     elif Path(input_object).is_dir():
-        manifest_files = [item for item in Path(input_object).rglob('*') if item.suffix in ('.upm', '.xml')]
+        manifest_files = natsorted([item for item in Path(input_object).rglob('*') if item.suffix in ('.upm', '.xml')], alg=ns.IC)
     return manifest_files
 
 
