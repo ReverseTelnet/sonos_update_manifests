@@ -79,6 +79,7 @@ venv/
 *.xlsm
 *.xlsx
 *.yaml
+*.zip
 
 
 
