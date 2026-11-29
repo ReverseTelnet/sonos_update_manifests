@@ -396,6 +396,16 @@ if could_not_verify:
 
 
 
+#  ─────────  Actionable Intelligence | Malformed Manifest Files  ─────────
+
+
+
+if malformed_manifests:
+    rich_print('\n\n[bold red]The Following Files Had Malformed Manifest Text:[/bold red]')
+    rich_print_list(malformed_manifests)
+
+
+
 PRINT_NEWLINES(3)
 
 
