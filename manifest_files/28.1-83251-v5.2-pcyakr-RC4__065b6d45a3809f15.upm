@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<update_manifest version="1" revision="1416988667" system_version="28.1-83251" sys_flags="0x1">
+  <update_list>
+    <image model="2" version="24.1-75101">http://update.sonos.com/firmware/Gold/24.1-75101-v4.3-CR100-L2/^24.1-75101</image>
+    <image model="6"  version="28.1-83140">http://update-firmware.sonos.com/firmware/Gold/28.1-83251-v5.2-pcyakr-RC4/^28.1-83140</image>
+    <image model="9"  version="28.1-83251">http://update-firmware.sonos.com/firmware/Gold/28.1-83251-v5.2-pcyakr-RC4/^28.1-83251</image>
+    <image model="10" version="28.1-83040">http://www.sonos.com/redir/icr_appstore</image>
+    <image model="11" version="28.1-83040"></image>
+  </update_list>
+</update_manifest>
+<!-- SIGNATURE:065b6d45a3809f1509e9124566cbf4a3fb5d3c445a9e70b8a758b9db9ebccf46ee5408728fcf5331142429ec20e06b7646dca185ccc3e4058d3deac77e7258e59e778b9a37ba370d205949de9528dc37a20fec5c9b5e35e95162d1c1a95331c930126f7c462c3512f299d6d7c25854e4622e9be4770eaa1691c80052b5cd4360 -->
