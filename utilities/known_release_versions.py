@@ -21,6 +21,7 @@
 
 
 known_manifest_release_versions = [
+    '36.4-42130-v7.3-atqtwy-GA-1',
     '55.1-74250-v11.0-ytwbbr-GA-1',
     '57.3-79200-v11.2.2-vjulqe-GA-1',
     '57.5-87010-v11.2.6-aocdfj-GA-1',
@@ -48,6 +49,7 @@ known_manifest_release_versions = [
     '62.1-86220-v13.0-mtbvge-GA-1',
     '62.1-86220-v13.0-mtbvge-GA-1',
     '62.1-87200-v13.0.2-vqwxip-GA-1',
+    '62.1-88070-v13.0.5-lqipsm-GA-1',
     '63.2-90210-v13.1.4-jaffit-GA-1',
     '64.3-19080-v13.2-udvsve-GA-1',
     '64.3-19080-v13.2-udvsve-GA-1',
@@ -194,15 +196,18 @@ known_manifest_release_versions = [
     '2024-Sonos-15-m69dr5s59T-GA-1',
     '2024-Sonos-18-ImHN1eseKR-GA-5',
     '2024-Sonos-21-L24oAM60S8-GA-2',
+    '2024-Sonos-22-S40Sm9Sm56-GA-1',
     '2024-Sonos-23-CHGqCYBLES-GA-1-Manifest',
     '2024-Sonos-23-CHGqCYBLES-GA-1-Manifest',
     '2025-Sonos-19-ofM39TDblB-GA-1',
+    '2025-Sonos-19-vNxIWcz6o6-SP-1-Prima',
     '2025-Sonos-24-ItyxyCeNmD-GA-1',
     '2026-Sonos-01-uuRBqzBZDB-SP-1-Pwn2own',
     '2026-Sonos-05-qLcdG8B1NH-SP-1',
     '2026-Sonos-08-1jZfpediFd-GA-1',
     '2026-Sonos-09-VtAVTkHeV6-GA-1',
     '2026-Sonos-10-Te60XLo9iX-GA-1',
+    '2026-Sonos-14-WyD18XznPL-GA-1',
     '2026-Sonos-15-CBcesbaU59-GA-1',
     '2026-Sonos-16-oTC1hrxrvi-GA-1',
     '2026-Sonos-17-aiVIZ66IGK-GA-1',
@@ -222,6 +227,7 @@ known_manifest_release_versions = [
     '2026-Sonos-22-vd4jBpORK9-GA-1',
     '2026-Sonos-22-vd4jBpORK9-GA-1',
     'c6f38e9f884349afba786f630ead94ca',
+    'GOLD',
     'Sonos-23-vNNWqcR4xJ-SP-1'
 ]
 
