@@ -24,7 +24,7 @@
 
 known_macos_versions = {
     '28.1-86141': 'http://update-firmware.sonos.com/firmware/Gold/28.1-86141-v5.3.2-MDCR-O1/28.1-86141-1-4.dmg',
-    '34.16-37101': 'http://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-4.dmg',
+    '34.16-37101': 'http://update-firmware.sonos.com/firmware/Prod/34.16-37101-v7.1-nzhemz-LR-1/34.16-37101-1-4.dmg',
     '36.4-41270': 'http://update-firmware.sonos.com/firmware/Gold/36.4-42130-v7.3-atqtwy-GA-1/36.4-41270-1-4.dmg',
     '38.9-46251': 'http://update-firmware.sonos.com/firmware/Prod/38.9-46251-v8.1.1-mvckho-LR-1/38.9-46251-1-4.dmg',
     '47.2-59120': 'http://update-firmware.sonos.com/firmware/Prod/47.2-59120-v9.3-fctsul-LR-1/47.2-59120-1-4.dmg',
