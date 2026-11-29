@@ -201,6 +201,29 @@ def find_body_and_signature(file, contents):
 
 
 
+# ╭────────────────────────────────────────────────────────────────────────╮
+# │                                                                        │
+# │                   Rich Print List - Helper Function                    │
+# │                                                                        │
+# ╰────────────────────────────────────────────────────────────────────────╯
+
+
+
+from utilities.common_utilities import four_spaces
+
+
+
+#  ──────────────────────  Function Name Says It All  ──────────────────────
+
+
+
+def rich_print_list(input_list):
+    sorted_list = natsorted(input_list, alg=ns.IC)
+    for item in sorted_list:
+        rich_print(f'{four_spaces}{item}')
+
+
+
 # ╭──────────────────────────────────────────────────────────────────────────╮
 # │                                                                          │
 # │                        If Name Equals Main Function                      │
