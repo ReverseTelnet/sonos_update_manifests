@@ -386,6 +386,16 @@ could_not_verify, malformed_manifests = if_name_equals_main(manifest_files)
 
 
 
+#  ─────────  Actionable Intelligence | Unverified Manifest Files  ─────────
+
+
+
+if could_not_verify:
+    rich_print('\n\n[bold red]The Following Files Could Not Be Verified:[/bold red]')
+    rich_print_list(could_not_verify)
+
+
+
 PRINT_NEWLINES(3)
 
 
