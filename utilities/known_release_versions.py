@@ -21,6 +21,7 @@
 
 
 known_manifest_release_versions = [
+    '28.1-83251-v5.2-pcyakr-RC4',
     '36.4-42130-v7.3-atqtwy-GA-1',
     '55.1-74250-v11.0-ytwbbr-GA-1',
     '57.3-79200-v11.2.2-vjulqe-GA-1',
@@ -227,7 +228,6 @@ known_manifest_release_versions = [
     '2026-Sonos-22-vd4jBpORK9-GA-1',
     '2026-Sonos-22-vd4jBpORK9-GA-1',
     'c6f38e9f884349afba786f630ead94ca',
-    'GOLD',
     'Sonos-23-vNNWqcR4xJ-SP-1'
 ]
 
