@@ -227,6 +227,7 @@ known_manifest_release_versions = [
     '2026-Sonos-22-vd4jBpORK9-GA-1',
     '2026-Sonos-22-vd4jBpORK9-GA-1',
     '2026-Sonos-22-vd4jBpORK9-GA-1',
+    '364081f68d074ebdae86729c21a9efe4',
     'c6f38e9f884349afba786f630ead94ca',
     'Sonos-23-vNNWqcR4xJ-SP-1'
 ]
