@@ -117,7 +117,6 @@ known_manifest_urls = [
     'http://update-firmware.sonos.com/firmware/Prod/94.1-76220-v18.3-sRdooLZCvj-RC-3/update.upm',
     'http://update-firmware.sonos.com/firmware/Prod/95.0-77060-v18.4-HwYJSN97Ae-RC-2/update.upm',
     'http://update-firmware.sonos.com/firmware/Prod/96.0-78270-v18.6-xhPUjlijVZ-RC-1/update.upm',
-    'http://update-firmware.sonos.com/firmware/Prod/96.0-79160-v18.6-s8e6fwRJ0F-RC-3-SP1/update.upm',
     'http://update-firmware.sonos.com/firmware/Prod/96.1-79270-v18.7-4b07MiHfnw-RC-2/update.upm',
     'http://update-firmware.sonos.com/firmware/Prod/97.1-80312-v18.8-jZ0oXJNpeN-RC-6/update.upm',
     'http://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/update.upm',
