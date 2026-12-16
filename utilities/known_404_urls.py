@@ -166,6 +166,7 @@ known_404_url_list = [
     'http://update-firmware.sonos.com/firmware/Prod/90.0-75190-v17.2.3-lDpGfsxQdy-RC-4/update.upm',
     'http://update-firmware.sonos.com/firmware/Prod/92.0-70230-v17.6-1hBqrv6Z5h-RC-2/update.upm',
     'http://update-firmware.sonos.com/firmware/Prod/96.0-75280-v18.6-0DE12E5D85D1A66D-Alpha-1/update.upm',
+    'http://update-firmware.sonos.com/firmware/Prod/96.0-79160-v18.6-s8e6fwRJ0F-RC-3-SP1/update.upm',
     'http://update-firmware.sonos.com/firmware/Prod/96.1-79270-v18.7-3A720BFE13EAB9EA-RC-2/update.upm',
     'http://update-firmware.sonos.com/firmware/Prod/364081f68d074ebdae86729c21a9efe4/update.upm',
     'http://update-firmware.sonos.com/firmware/Prod/c6f38e9f884349afba786f630ead94ca/update.upm',
