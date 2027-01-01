@@ -23,7 +23,7 @@
 
 
 known_windows_versions = {
-    '34.16-37101': 'http://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-3.exe',
+    '34.16-37101': 'http://update-firmware.sonos.com/firmware/Prod/34.16-37101-v7.1-nzhemz-LR-1/34.16-37101-1-3.exe',
     '36.4-41272': 'http://update-firmware.sonos.com/firmware/Gold/36.4-42130-v7.3-atqtwy-GA-1/36.4-41272-1-3.exe',
     '57.3-79060': 'http://update-firmware.sonos.com/firmware/Prod/57.3-79200-v11.2.2-vjulqe-GA-1/57.3-79060-1-3.exe',
     '57.5-87010': 'http://update-firmware.sonos.com/firmware/Prod/57.5-87010-v11.2.6-aocdfj-GA-1/57.5-87010-1-3.exe',
